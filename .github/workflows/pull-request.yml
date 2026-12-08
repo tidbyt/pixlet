@@ -7,7 +7,7 @@ on:
 
 jobs:
   lint:
-    runs-on: ubuntu-22.04
+    runs-on: modal-ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
 
