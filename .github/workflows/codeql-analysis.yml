@@ -23,7 +23,7 @@ on:
 jobs:
   analyze:
     name: Analyze
-    runs-on: ubuntu-22.04
+    runs-on: modal-ubuntu-22.04
     permissions:
       actions: read
       contents: read
